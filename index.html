@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Übersicht · MG Home Server</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f8f4;color:#202239;font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#4136a7;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #816af2;outline-offset:5px}
+.wrap{width:min(1080px,90%);margin:auto}
+header,footer,.brand,nav{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:20px;flex-wrap:wrap}
+header{padding:26px 0;border-bottom:1px solid #dcdce1}
+.brand,nav a{color:inherit;text-decoration:none}
+.brand{font-size:18px;font-weight:680;letter-spacing:-.04em;gap:11px}
+.mark{display:grid;place-items:center;background:#252344;color:white;border-radius:12px;width:42px;height:42px;letter-spacing:-.07em;font-size:17px}
+nav{gap:26px;font-size:15px;font-weight:520}
+nav a[aria-current]{color:#5446bc;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+main{padding:clamp(38px,6vw,78px) 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(40px,5.5vw,68px);font-weight:620;letter-spacing:-.06em;line-height:1.04;text-wrap:balance;overflow-wrap:anywhere;hyphens:auto}
+h2{font-size:23px;line-height:1.3;letter-spacing:-.035em;font-weight:630}
+p{color:#4c5063;margin-top:12px}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.55;max-width:52ch;margin-top:22px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%}
+.art{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;aspect-ratio:1.5;background:linear-gradient(146deg,#221e46,#5044a2 60%,#9883e0)}
+.art:before,.art:after,.art i{content:"";position:absolute;border-radius:100%}
+.art:before{width:36%;aspect-ratio:1;background:linear-gradient(#fff5cf,#ffcca5);left:32%;top:16%}
+.art i{height:92%;width:145%;left:-12%;top:51%;transform:rotate(-12deg);background:#b3abea}
+.art i+i{top:64%;left:-25%;background:#7266c6;transform:rotate(11deg)}
+.art:after{width:150%;height:100%;top:72%;left:0;background:#322c69;transform:rotate(-13deg)}
+.details{margin-top:clamp(40px,6vw,72px);display:grid;grid-template-columns:1fr 1fr;gap:5%}
+.details section{border-top:1px solid #cdced8;padding-top:23px}
+.details a{display:inline-block;margin-top:17px;font-size:16px;font-weight:600}
+article{max-width:760px;margin:auto}
+article h1{font-size:clamp(32px,5.2vw,58px)}
+article section{margin-top:32px}
+article .lead{max-width:65ch}
+code{font-size:.92em;background:#eceaf8;padding:.08em .25em;border-radius:4px}
+footer{padding:24px 0 34px;border-top:1px solid #dcdce1;color:#585d70;font-size:14px}
+@media(max-width:780px){.hero,.details{grid-template-columns:1fr;gap:34px}.art{aspect-ratio:2.5}.art:before{width:22%;left:39%}header{padding:20px 0}nav{width:100%;gap:18px;flex-wrap:wrap;font-size:14px}footer{gap:8px}body{font-size:16px}}
+@media(max-width:400px){nav{gap:12px;font-size:13px}.wrap{width:92%}}
+</style></head>
+<body><div class="wrap"><header><a class="brand" href="index.html"><span class="mark" aria-hidden="true">MG</span>MG Home Server</a>
+<nav aria-label="Hauptnavigation"><a href="index.html" aria-current="page">Übersicht</a><a href="privacy.html">Datenschutz</a><a href="terms.html">Nutzungsbedingungen</a></nav></header>
+<main><div class="hero"><div><h1>Zwei Wochen im Überblick</h1>
+<p class="lead">MG Home Server wertet Schlaf, Tagesform, Aktivität und Schritte auf dem eigenen Rechner aus. Die private Anwendung ist nur für das eigene Oura-Konto vorgesehen.</p></div>
+<div class="art" aria-hidden="true"><i></i><i></i></div></div>
+<div class="details"><section><h2>Welche Daten werden gelesen?</h2>
+<p>Nach der Freigabe bei Oura liest das lokale Programm Tageswerte der letzten zwei abgeschlossenen Kalenderwochen. Es zeigt an, wie viele Tage vorliegen, und auf Wunsch die Wochenmittel.</p>
+<a href="privacy.html">Datenschutzhinweise lesen</a></section>
+<section><h2>Wo läuft die Auswertung?</h2>
+<p>Die Auswertung erfolgt im lokalen Terminal. Diese Website stellt nur die Projektinformationen bereit. Sie hat keinen Zugang zum Oura-Konto und zeigt keine persönlichen Ergebnisse an.</p>
+<a href="terms.html">Nutzungsbedingungen lesen</a></section></div></main>
+<footer><span>MG Home Server · Stand 20. Dezember 2026</span><a href="https://github.com/MG1108x">Projektbetreiber auf GitHub</a></footer>
+</div></body></html>
